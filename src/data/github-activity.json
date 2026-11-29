@@ -2,7 +2,7 @@
   "enabled": true,
   "username": "niclaslindstedt",
   "profileUrl": "https://www.github.com/niclaslindstedt",
-  "fetchedAt": "2026-11-28T14:19:37.336Z",
+  "fetchedAt": "2026-11-29T14:22:20.755Z",
   "maxDailyCommits": 254,
   "years": [
     {
@@ -5666,11 +5666,11 @@
     },
     {
       "year": 2026,
-      "totalCommits": 16661,
+      "totalCommits": 16793,
       "busiestMonth": 11,
-      "busiestMonthCount": 2403,
-      "busiestWeekStart": "2026-11-08",
-      "busiestWeekCount": 757,
+      "busiestMonthCount": 2535,
+      "busiestWeekStart": "2026-11-22",
+      "busiestWeekCount": 789,
       "busiestDay": "2026-11-14",
       "busiestDayCount": 254,
       "dailyCommits": [
@@ -6005,8 +6005,8 @@
         77,
         93,
         103,
-        44,
-        0,
+        109,
+        67,
         0,
         0,
         0,
