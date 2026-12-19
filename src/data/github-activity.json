@@ -2,7 +2,7 @@
   "enabled": true,
   "username": "niclaslindstedt",
   "profileUrl": "https://www.github.com/niclaslindstedt",
-  "fetchedAt": "2026-12-18T11:27:15.847Z",
+  "fetchedAt": "2026-12-19T10:52:42.441Z",
   "maxDailyCommits": 254,
   "years": [
     {
@@ -5666,7 +5666,7 @@
     },
     {
       "year": 2026,
-      "totalCommits": 19028,
+      "totalCommits": 19157,
       "busiestMonth": 11,
       "busiestMonthCount": 2850,
       "busiestWeekStart": "2026-11-29",
@@ -6025,8 +6025,8 @@
         0,
         83,
         108,
-        28,
-        0,
+        96,
+        61,
         0,
         0,
         0,
